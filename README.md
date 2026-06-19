@@ -1,4 +1,4 @@
 # New Project
 
 this project is created from local system.
-Created by piyush Khatri.
+Created by Piyush Khatri.
